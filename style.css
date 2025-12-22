@@ -1,12 +1,53 @@
+@font-face {
+  font-family: "PoppinsBold";
+  src: url("../fonts/Poppins-Bold.woff2") format("woff2"),
+    url("../fonts/Poppins-Bold.woff") format("woff");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PoppinsMedium";
+  src: url("../fonts/Poppins-Medium.woff2") format("woff2"),
+    url("../fonts/Poppins-Medium.woff") format("woff");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PoppinsRegular";
+  src: url("../fonts/Poppins-Regular.woff2") format("woff2"),
+    url("../fonts/Poppins-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "PoppinsSemiBold";
+  src: url("../fonts/Poppins-SemiBold.woff2") format("woff2"),
+    url("../fonts/Poppins-SemiBold.woff") format("woff");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("../fonts/BebasNeue-Regular.woff2") format("woff2"),
+    url("../fonts/BebasNeue-Regular.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
 * {
+  font-family: "PoppinsRegular", system-ui, -apple-system, Segoe UI, Roboto,
+    Arial, sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
 body {
-  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont,
-    sans-serif;
   background-color: #181818;
   color: #ffffff;
 }
@@ -94,15 +135,18 @@ body {
 }
 
 .hero-text {
+  font-family: "PoppinsSemiBold";
   max-width: 520px;
 }
 
 .hero-intro {
+  font-family: "PoppinsSemiBold";
   font-size: 16px;
   margin-bottom: 6px;
 }
 
 .hero-name {
+  font-family: "PoppinsSemiBold";
   font-size: 20px;
   font-weight: 600;
   color: #ff7a00;
@@ -110,6 +154,7 @@ body {
 }
 
 .hero-title {
+  font-family: "PoppinsMedium";
   font-size: 56px;
   line-height: 1.1;
   font-weight: 800;
@@ -117,6 +162,7 @@ body {
 }
 
 .hero-description {
+  font-family: "PoppinsRegular";
   font-size: 14px;
   color: #c4c4c4;
   line-height: 1.7;
@@ -253,6 +299,7 @@ body {
 }
 
 .services-title {
+  font-family: "PoppinsSemiBold";
   text-align: center;
   color: #fff;
   font-size: 48px;
@@ -261,6 +308,7 @@ body {
 }
 
 .services-subtitle {
+  font-family: "PoppinsRegular";
   text-align: center;
   color: #d9d9d9;
   max-width: 932px;
@@ -336,7 +384,6 @@ body {
   margin-bottom: 40px;
 }
 
-/* აქ უკვე აღარ ვეხებით .btn-ს, რომ ზედა ღილაკები არ გაფუჭდეს */
 .filter-btn {
   border: none;
   padding: 10px 16px;
@@ -361,14 +408,14 @@ body {
 }
 
 .card {
-  width: 360px; /* ბარათი და სურათის ბლოკი ერთი ზომისაა */
+  width: 360px;
 }
 
 .img-box {
   background: #f1e7dc;
   border-radius: 12px;
   width: 100%;
-  height: 460px; /* სურვილისამებრ შეცვალე */
+  height: 460px;
   overflow: hidden;
 }
 
@@ -561,7 +608,7 @@ body {
   position: fixed;
   inset: 0;
   background: rgba(0, 0, 0, 0.65);
-  display: none; /* hidden by default */
+  display: none;
   align-items: center;
   justify-content: center;
   padding: 20px;
@@ -649,4 +696,293 @@ body {
   text-align: center;
   padding: 18px 0;
   font-size: 14px;
+}
+
+.menu-btn {
+  display: none;
+  width: 38px;
+  height: 28px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menu-btn span {
+  display: block;
+  height: 3px;
+  background: #fff;
+  border-radius: 99px;
+  margin: 6px 0;
+}
+
+@media (max-width: 420px) {
+  .container {
+    width: 90%;
+  }
+
+  .header {
+    padding: 18px 0;
+  }
+
+  .header-inner {
+    gap: 12px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .btn-primary {
+    display: none;
+  }
+
+  .burger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    color: #fff;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+  }
+
+  .hero {
+    padding: 40px 0 60px;
+  }
+
+  .hero-inner {
+    flex-direction: column;
+    min-height: auto;
+    gap: 28px;
+    align-items: flex-start;
+  }
+
+  .hero-text {
+    max-width: 100%;
+  }
+
+  .hero-title {
+    font-size: 36px;
+    line-height: 1.15;
+  }
+
+  .hero-description {
+    font-size: 13px;
+  }
+
+  .hero-image-block {
+    width: 100%;
+    align-items: center;
+  }
+
+  .photo-circle {
+    width: 240px;
+    height: 240px;
+    border-width: 7px;
+  }
+
+  .social-links img {
+    width: 22px;
+    height: 22px;
+    display: block;
+  }
+
+  .about-inner {
+    flex-direction: column;
+    gap: 26px;
+    align-items: flex-start;
+  }
+
+  .about-left,
+  .about-right {
+    width: 100%;
+  }
+
+  .about-photo {
+    width: 240px;
+    height: 240px;
+    border-width: 7px;
+    margin: 0 auto;
+  }
+
+  .about-title {
+    font-size: 28px;
+  }
+
+  /* Services */
+  .services {
+    padding: 60px 0;
+  }
+
+  .services-title {
+    font-size: 30px;
+  }
+
+  .services-subtitle {
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 12px auto 28px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .service-card {
+    width: 100%;
+    height: auto;
+  }
+
+  .service-name {
+    font-size: 22px;
+    width: auto;
+    height: auto;
+  }
+
+  .title {
+    font-size: 30px;
+    margin-top: 70px;
+  }
+
+  .desc {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .filters {
+    gap: 10px;
+    justify-content: flex-start;
+  }
+
+  .filter-btn {
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 13px;
+  }
+
+  .cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 26px;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 340px;
+  }
+
+  .img-box {
+    height: 420px;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    padding: 70px 0;
+  }
+
+  .testimonials-title {
+    font-size: 30px;
+  }
+
+  .testimonials-desc {
+    font-size: 13px;
+    margin: 0 auto 30px;
+  }
+
+  .testimonial-card {
+    flex-direction: column;
+    text-align: left;
+    padding: 26px 18px;
+    gap: 18px;
+  }
+
+  .testimonial-photo {
+    width: 90px;
+    height: 90px;
+  }
+
+  .testimonial-text {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+
+  .testimonial-dots span {
+    width: 26px;
+    height: 8px;
+  }
+
+  /* Contact */
+  .contact {
+    padding: 60px 0 80px;
+  }
+
+  .contact-title {
+    font-size: 30px;
+  }
+
+  .contact-desc {
+    font-size: 13px;
+  }
+
+  .contact-form {
+    max-width: 100%;
+  }
+
+  .contact-row {
+    flex-direction: column; /* 3 input ერთ სვეტზე */
+    gap: 14px;
+    margin-bottom: 14px;
+  }
+
+  .contact-row input {
+    width: 100%;
+    height: 60px;
+    border-radius: 12px;
+  }
+
+  .contact-form textarea {
+    width: 100%;
+    height: 110px;
+    border-radius: 12px;
+  }
+
+  .contact-btn {
+    width: 100%;
+    max-width: 260px;
+    padding: 14px 0;
+  }
+
+  /* Footer */
+  .footer {
+    min-height: auto;
+  }
+
+  .footer-inner {
+    margin-top: 0;
+    padding: 50px 0;
+    gap: 24px;
+  }
+
+  .footer-nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .footer-socials img {
+    margin-top: 0;
+    width: 22px;
+    height: 22px;
+    display: block;
+  }
+}
+
+/* Default: burger hidden on desktop */
+.burger {
+  display: none;
 }
