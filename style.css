@@ -813,7 +813,6 @@ body {
     font-size: 28px;
   }
 
-  /* Services */
   .services {
     padding: 60px 0;
   }
@@ -880,7 +879,6 @@ body {
     height: 420px;
   }
 
-  /* Testimonials */
   .testimonials {
     padding: 70px 0;
   }
@@ -916,7 +914,6 @@ body {
     height: 8px;
   }
 
-  /* Contact */
   .contact {
     padding: 60px 0 80px;
   }
@@ -934,7 +931,7 @@ body {
   }
 
   .contact-row {
-    flex-direction: column; /* 3 input ერთ სვეტზე */
+    flex-direction: column;
     gap: 14px;
     margin-bottom: 14px;
   }
@@ -957,7 +954,6 @@ body {
     padding: 14px 0;
   }
 
-  /* Footer */
   .footer {
     min-height: auto;
   }
@@ -982,7 +978,6 @@ body {
   }
 }
 
-/* Default: burger hidden on desktop */
 .burger {
   display: none;
 }
